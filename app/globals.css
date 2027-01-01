@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme{--color-indigo:#1b2a6b;--color-ink:#0d1233;--color-chalk:#eef0f7;--color-gold:#ffb000;--color-coral:#ff6a4d;--font-display:"Bricolage Grotesque Variable",sans-serif;--font-sans:"Instrument Sans Variable",sans-serif}
+body{background:var(--color-chalk);color:var(--color-ink);font-family:var(--font-sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--font-display);font-weight:800;line-height:.95;letter-spacing:-.02em}
+h2{font-size:clamp(2.5rem,7vw,6rem);margin-bottom:2rem}h3{font-size:1.6rem;margin-bottom:.5rem}
+:focus-visible{outline:3px solid var(--color-coral);outline-offset:3px}
+.btn{display:inline-block;border:2px solid currentColor;border-radius:99px;padding:.6rem 1.2rem;font-weight:600;cursor:pointer}
+.btn[aria-pressed=true],.btn[aria-selected=true],.gold{background:var(--color-gold);color:var(--color-ink);border-color:var(--color-gold)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;padding:1.5rem;overflow:hidden}
+.simple *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
